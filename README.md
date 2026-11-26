@@ -7,42 +7,7 @@
 <div align="center">
   <img src="https://64.media.tumblr.com/d4bad4a677f077abe861b9a807e06262/4be7af509ba74965-17/s100x200/3cc53965c332c53837c7e7ba850121b07ab6926c.gifv"
 
-‎ ‎ ‎ ‎ ‎  you can call me **yang**, **berke**, or **nico**, or you can just call me nico.
-
-<div align="center">
-  <img src="https://64.media.tumblr.com/b40d8260c05607ed412767b9d1d6b068/4be7af509ba74965-e9/s100x200/66f6384bd90aacada1bf48f33f82d1dddf96dae1.gifv"
-
-
-‎ ‎ ‎ ‎ ‎ ‎ my preferred pronouns are *STRICTLY* **any/all** (**PLEASE note that i reccommend masculine/gender-neutral terms instead of feminine terms!**)
-
-
-
-<div align="center">
-  <img src="https://64.media.tumblr.com/dfc8539d1be6329f803006af4de2cf8b/4be7af509ba74965-75/s100x200/2d402492ea99d6aa2d9c393af046eea1dfef9f14.gifv"
-
-
-  ‎ *‎AuDHD* **INFJ**, i am a introverted + socially drained individual who often struggles to talk to people, so *please* be patient when talking 2 me!
-
-  
-
-<div align="center">
-  <img src="https://64.media.tumblr.com/da852d9d8815e6c4cbdbf340c8479ee3/4be7af509ba74965-fe/s100x200/06c40e7593e9df2c2d26776b0895358f61385157.gifv"
-
-
-‎ ‎ ‎ ‎ ‎***aroace*** unlabeled lavenderian , **all** slurs i say i **can** reclaim. i may act somewhat rude/insensitive to others
-
-
-
-
-<div align="center">
-  <img src="https://64.media.tumblr.com/cdaa5b6f233a7885d8997107a24b041f/4be7af509ba74965-93/s100x200/729f426db49001d539e5c7a3b0951aa54d4f6017.gifv"
-
-
-
-  ‎ ‎ ‎ ‎ ‎ ‎ ‎MAIN INTERESTS: **PHIGHTING!, jaadugar: a witch in mongolia**, **south park**, nullscape, **limbus company, library of ruina + project moon in general**, **outlaws of robloxia** & **skullgirls**.
-
-
-    
+‎ ‎ ‎ ‎ ‎  
 ᛝㅤ[ata](https://lcbsinner6.atabook.org/)ㅤ[rentry](https://rentry.co/HELLMAlDEN/)
 
 ***
